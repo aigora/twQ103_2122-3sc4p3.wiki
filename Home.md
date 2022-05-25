@@ -41,3 +41,12 @@ Finalmente, cuando acierta todos los acertijos el juego llega a su fin y se mues
 - void menu2:
 
 ![](https://github.com/aigora/twQ103_2122-3sc4p3/blob/master/images/void%20menu2.jpg)
+
+    -Booleanos:
+![](https://github.com/aigora/twQ103_2122-3sc4p3/blob/master/images/bool.jpg)
+
+    -Bucle que mantiene el juego en marcha:
+![](https://github.com/aigora/twQ103_2122-3sc4p3/blob/master/images/bucle.jpg)
+
+    -Bucle puntaje:
+![](https://github.com/aigora/twQ103_2122-3sc4p3/blob/master/images/bucle%20puntaje.jpg)
