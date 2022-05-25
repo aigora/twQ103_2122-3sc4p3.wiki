@@ -24,7 +24,7 @@ Finalmente, cuando acierta todos los acertijos el juego llega a su fin y se mues
     -Funciones:
 ![](https://github.com/aigora/twQ103_2122-3sc4p3/blob/master/images/funciones_todas.jpg)
 
-Las funciones principales son:
+    -Las funciones principales son:
 - void imprimir_enunciados: lee todos los ficheros de los acertijos
 - void continuar: para pasar de nivel
 - void quedeseahacer: le pregunta al jugador si elige pista o escribir la solucion.
