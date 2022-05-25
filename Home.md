@@ -23,3 +23,4 @@ Finalmente, cuando acierta todos los acertijos el juego llega a su fin y se mues
 
     -Funciones:
 ![](https://github.com/aigora/twQ103_2122-3sc4p3/blob/master/images/funciones_todas.jpg)
+Las funciones principales son
