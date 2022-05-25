@@ -3,8 +3,4 @@ Welcome to the twQ103_2122-3sc4p3 wiki!
 
 **1-Descripción**
 Al iniciar el juego al usuario se le pregunta cuántos jugadores son y los nombres. Después sale el menu de inicio
-![](C:\Users\prestamo_admin\Documents\GitHub\twQ103_2122-3sc4p3\images\menu_de_inicio.jpg)
-
-![](C:\Users\prestamo_admin\Documents\GitHub\twQ103_2122-3sc4p3\images\acertijo1.jpg)
-
-![](C:\Users\prestamo_admin\Documents\GitHub\twQ103_2122-3sc4p3\images\MicrosoftTeams-image (1).png)
+![]https://github.com/aigora/twQ103_2122-3sc4p3/blob/master/images/puntaje%20final.jpg
