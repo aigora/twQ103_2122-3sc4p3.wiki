@@ -18,4 +18,4 @@ Finalmente, cuando acierta todos los acertijos el juego llega a su fin y se mues
     -Estructura:
  _struct game_
 ![](https://github.com/aigora/twQ103_2122-3sc4p3/blob/master/images/estructura%20game.jpg)
-    -Funciones:
+                    -Funciones:![](https://github.com/aigora/twQ103_2122-3sc4p3/blob/master/images/funciones_todas.jpg)
