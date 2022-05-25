@@ -14,7 +14,7 @@ Finalmente, cuando acierta todos los acertijos el juego llega a su fin y se mues
 
 **2-Explicación del código**
 
-    ### -Librerías:
+    ### Librerías:
 <stdio.h> <stdlib.h> <windows.h> <stdbool.h> <string.h> <conio.h>---
 
     -Estructura:
