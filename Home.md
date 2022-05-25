@@ -2,9 +2,10 @@
 3sc4p3 es un escape room virtual donde el jugador/jugadores están encerrados en la clase de química. Para poder salir de la universidad tienen que someterse a una serie de acertijos. En caso de elegir multijugador gana el que consiga el mayor número de puntos.
 
 **1-Descripción**
-Al iniciar el juego al usuario se le pregunta cuántos jugadores son y los nombres. Después sale el menu de inicio
-
-
+Al iniciar el juego al usuario se le pregunta cuántos jugadores son y los nombres. Después sale el menu de inicio:
 ![](https://github.com/aigora/twQ103_2122-3sc4p3/blob/master/images/menu_de_inicio.jpg)
+
+El juego consta de 9 acertijos, a continuación muestro uno de ellos:
+
 
 ![](https://github.com/aigora/twQ103_2122-3sc4p3/blob/c1ecb5016a21d49c6a0161a478d5b79092d0303b/images/puntaje%20final.jpg)
