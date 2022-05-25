@@ -32,11 +32,12 @@ Finalmente, cuando acierta todos los acertijos el juego llega a su fin y se mues
 
 ![](https://github.com/aigora/twQ103_2122-3sc4p3/blob/master/images/void%20continuar.jpg)
 
-- void quedeseahacer: le pregunta al jugador si elige pista o escribir la solucion.
+- void quedeseahacer: le pregunta al jugador si elige pista o escribe la solucion.
 ![](https://github.com/aigora/twQ103_2122-3sc4p3/blob/master/images/void%20quedeseahacer.jpg)
 
 - void menu:
 ![](https://github.com/aigora/twQ103_2122-3sc4p3/blob/master/images/void%20menu.jpg)
 
 - void menu2:
+
 ![](https://github.com/aigora/twQ103_2122-3sc4p3/blob/master/images/void%20menu2.jpg)
