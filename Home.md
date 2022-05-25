@@ -6,7 +6,7 @@ Al iniciar el juego al usuario se le pregunta cuántos jugadores son y los nombr
 ![](https://github.com/aigora/twQ103_2122-3sc4p3/blob/master/images/menu_de_inicio.jpg)
 
 El juego consta de 9 acertijos, a continuación muestro uno de ellos:
-![]( twQ103_2122-3sc4p3/images/puntaje final.jpg )
+![](https://github.com/aigora/twQ103_2122-3sc4p3/blob/master/images/acertijo1.jpg)
 En el caso de que el primer jugador hubiera respondido mal, el turno se pasaría al siguiente jugador.
 
 Finalmente, cuando acierta todos los acertijos el juego llega a su fin y se muestra el puntaje final:
