@@ -11,3 +11,9 @@ En el caso de que el primer jugador hubiera respondido mal, el turno se pasaría
 
 Finalmente, cuando acierta todos los acertijos el juego llega a su fin y se muestra el puntaje final:
 ![](https://github.com/aigora/twQ103_2122-3sc4p3/blob/c1ecb5016a21d49c6a0161a478d5b79092d0303b/images/puntaje%20final.jpg)
+
+**2-Explicación del código**
+-Librerías:
+<stdio.h> <stdlib.h> <windows.h> <stdbool.h> <string.h> <conio.h>
+-1 Estructura:
+ *struct game
